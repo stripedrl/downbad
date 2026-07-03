@@ -7,13 +7,15 @@ const DB_API = {
    * Stream a completion. Calls onText(delta) as prose arrives.
    * Resolves { text, stopReason, stopSequence }.
    */
-  async stream({ apiKey, model, system, messages, maxTokens = 5000, stopSequences = [], onText = null, temperature = 1.0 }) {
+  async stream({ apiKey, model, system, messages, maxTokens = 5000, stopSequences = [], onText = null }) {
     const body = {
       model,
       max_tokens: maxTokens,
       system,
       messages,
-      temperature,
+      // Claude 4.6+/5 models run adaptive thinking by default, which silently
+      // consumes the max_tokens budget before any prose appears — keep it off.
+      thinking: { type: 'disabled' },
       stream: true,
     };
     if (stopSequences.length) body.stop_sequences = stopSequences;

@@ -85,7 +85,7 @@ const DB_ENGINE = {
       apiKey: this.apiKey(), model: this.model(),
       system: DB_PROMPTS.BIBLE_SYSTEM,
       messages: [{ role: 'user', content: `Generate the story bible for this run:\n\n${seedText}` }],
-      maxTokens: 4000, temperature: 1.0,
+      maxTokens: 8000,
     });
     const bible = this._extractJSON(raw);
     if (!bible || !bible.loveInterests) throw new Error('Story generation returned an unreadable bible. Try again.');

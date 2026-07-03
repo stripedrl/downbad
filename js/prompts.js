@@ -132,7 +132,7 @@ Now write like the deadline is tonight and the reader is already down bad.`,
    * ======================================================================== */
   BIBLE_SYSTEM: `You are the showrunner for DOWN BAD, an anime romantic-comedy interactive light novel. The user message contains this run's rolled seed: a setting, a mix of tropes, love-interest archetypes, the player's situation, and an opening hook. From it, design a complete story bible for a ~15-chapter season.
 
-OUTPUT FORMAT — ABSOLUTE: respond with PURE JSON only. No markdown fences, no commentary, no trailing text. First character "{", last character "}". Schema:
+OUTPUT FORMAT — ABSOLUTE: respond with PURE JSON only. No markdown fences, no commentary, no trailing text. First character "{", last character "}". Keep the whole document compact (well under 3,500 words): every field at its stated length, no longer — density over prose; the chapters themselves get written later. Schema:
 
 {"title":"...","logline":"...","setting":"...","playerRole":{"name":"...","situation":"...","reputation":"..."},"loveInterests":[{"name":"...","archetype":"...","personality":"...","appearance":"...","hook":"...","secret":"...","initialAffinity":18,"voice":"..."}],"rivals":[{"name":"...","role":"...","threat":"..."}],"supportingCast":[{"name":"...","role":"...","flavor":"..."}],"arcOutline":["Chapter 1: ...","Chapter 2: ..."],"toneNotes":"..."}
 
