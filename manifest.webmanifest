@@ -1,0 +1,13 @@
+{
+  "name": "DOWN BAD — an endless anime rom-com",
+  "short_name": "DOWN BAD",
+  "description": "A roguelike AI dating sim. Every run is a brand-new interactive rom-com novel.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#12081f",
+  "theme_color": "#12080f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
