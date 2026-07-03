@@ -188,7 +188,7 @@ const DB_UI = {
     const d = document.createElement('div');
     d.className = 'chapter-end-card';
     d.innerHTML = `<div class="cec-label">end of chapter ${data.chapter || ''}</div>` +
-      (data.teaser ? `<p class="cec-teaser">next: ${this.fmt(data.teaser)}</p>` : '');
+      (data.teaser ? `<p class="cec-teaser">next: ${this.fmt(String(data.teaser).replace(/^next:\s*/i, ''))}</p>` : '');
     this.els.story.appendChild(d);
     this.curP = null;
     this.scrollBottom();
